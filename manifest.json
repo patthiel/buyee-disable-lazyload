@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Buyee Disable Lazyload",
+  "version": "1.0",
+  "description": "Disables lazy loading on Buyee.jp pages so images load immediately instead of on scroll.",
+  "content_scripts": [
+    {
+      "matches": ["https://buyee.jp/item/search*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": { "id": "buyee-disable-lazyload@patthiel.github.io" }
+  }
+}
